@@ -1,0 +1,9 @@
+class UserNotFoundError(Exception):
+    ...
+
+class UnauthorizedError(Exception):
+    ...
+
+class AuthorizedError(Exception):
+    ...
+

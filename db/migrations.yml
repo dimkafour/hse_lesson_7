@@ -1,0 +1,1 @@
+conn: 'dbname=lesson7 user=postgres host=minikube port=30200 password=postgres'
